@@ -12,7 +12,7 @@
 
 - [GLM](https://github.com/JuliaStats/GLM.jl) [[Docs](https://juliastats.org/GLM.jl/stable/)] - Generalize linear statistical models.
   - `@formula` is a `macro` that converts `DataFrame` headers into `Terms`. It needs the exact headers to work. If the headers are generated instead, the `macro` will not work. In this case, construct the `formula` directly with `Term` types. `Term` takes `Symbol` types, which can take `String`.
-  - Example of a `formula` that does not use the macro:
+  - Example of a `formula` for time-series data that does not use the macro:
   - ```
     for (name, col) ∈ pairs(eachcol(df1[:,2:end]))
         df2 = select(df, 1, name)
