@@ -8,6 +8,11 @@
 - [DataFrames](https://github.com/JuliaData/DataFrames.jl) [[Docs](https://dataframes.juliadata.org/stable/)]  - Structure for storing tabular data, like in pandas. Uses Tables interface.
 - [CSV](https://github.com/JuliaData/CSV.jl) [[Docs](https://csv.juliadata.org/stable/)] - Load CSV files into Table that can be passed to a DataFrame or other structure.
 
+### Stats
+
+- [GLM](https://github.com/JuliaStats/GLM.jl) [Docs](https://juliastats.org/GLM.jl/stable/) - Generalize linear statistical models.
+-- 
+
 ### Web App Creation
 
 ### Package Creation
