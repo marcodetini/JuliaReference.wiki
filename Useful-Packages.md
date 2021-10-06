@@ -18,6 +18,7 @@
         df2 = select(df, 1, name)
         time = Symbol(names(df2)[1])
         model = lm(Term(name) ~ Term(time), df2)
+    end
 ```
 
 ### Web App Creation
