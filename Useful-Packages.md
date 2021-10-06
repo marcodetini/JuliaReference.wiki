@@ -20,6 +20,7 @@
         model = lm(Term(name) ~ Term(time), df2)
     end
 ```
+  - [Ref](https://discourse.julialang.org/t/using-all-independent-variables-with-formula-in-a-multiple-linear-model/43691)
 
 ### Web App Creation
 
