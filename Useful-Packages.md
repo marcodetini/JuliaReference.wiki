@@ -4,7 +4,8 @@
 
 ### Data Wrangling
 
-[DataFrames](https://github.com/JuliaData/DataFrames.jl) - Structure
+[DataFrames](https://github.com/JuliaData/DataFrames.jl) [Docs](https://dataframes.juliadata.org/stable/)  - Structure for storing tabular data, like in pandas. Uses Tables interface.
+
 [CSV](https://github.com/JuliaData/CSV.jl) - Load CSV files into Table that can be passed to a DataFrame or other structure.
 
 ### Web App Creation
