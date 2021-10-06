@@ -4,9 +4,9 @@
 
 Example of a `formula` for time-series data that does not use the macro ([Ref](https://discourse.julialang.org/t/using-all-independent-variables-with-formula-in-a-multiple-linear-model/43691)):
 ```
-    for (name, col) ∈ pairs(eachcol(df1[:,2:end]))
-        df2 = select(df, 1, name)
-        time = Symbol(names(df2)[1])
-        model = lm(Term(name) ~ Term(time), df2)
-    end
+for (name, col) ∈ pairs(eachcol(df1[:,2:end]))
+  df2 = select(df, 1, name)
+  time = Symbol(names(df2)[1])
+  model = lm(Term(name) ~ Term(time), df2)
+end
 ```
